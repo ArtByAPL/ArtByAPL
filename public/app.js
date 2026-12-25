@@ -698,7 +698,7 @@ function demoArtworks() {
     ['teal-hues', 'Driftwood', 'circular'],
     ['violet-hues', 'Amethyst Dusk', 'circular'],
     ['pink-hues', 'Fuchsia Bloom', 'circular'],
-    ['blue-hues-circular', 'Blue Hues', 'circular'],
+    ['blue-hues-circular', 'Blue Hues', 'circular', { sold: true }],
     ['warm-hues', 'Ember', 'circular'],
     ['orange-hues', 'Marigold', 'circular'],
     ['purple-blues', 'Midnight Plum', 'circular'],
